@@ -118,7 +118,6 @@ visiflo/
 ├── .gitignore
 ├── .env.example
 ├── mosquitto.py
-├── sql_wifidata.sql
 ├── visiflo.sql
 ├── visiflo_jsp/
 │   ├── list.jsp
