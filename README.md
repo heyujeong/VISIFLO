@@ -4,7 +4,7 @@
 > 담당 역할: 팀장 / Backend 개발
 
 ## 1. 프로젝트 소개
-![image](doc/images/_graph.png)![image](doc/images/_process.png)
+![image](doc/images/_graph.png)![image](doc/images/_heatmap.png)
 
 VisiFlo는 **VISIT(방문자) + FLOW(흐름)** 의 합성어로, Wi-Fi 신호를 활용해 강의실 주변의 방문 흐름과 혼잡도 변화를 확인하는 모니터링 시스템입니다.
 
