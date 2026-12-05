@@ -5,7 +5,8 @@
 
 ## 1. 프로젝트 소개
 ![image](doc/images/_graph.png)
-![image](doc/images/_heapmap.png)
+![image](doc/images/_heatpmap.png)
+
 VisiFlo는 **VISIT(방문자) + FLOW(흐름)** 의 합성어로, Wi-Fi 신호를 활용해 강의실 주변의 방문 흐름과 혼잡도 변화를 확인하는 모니터링 시스템입니다.
 
 코로나19 시기 위치 데이터의 활용 가능성에 주목해 기획했으며, 교내 강의실 4곳에 ESP8266 장치를 설치하고 Wi-Fi Probe Request 기반 데이터를 수집했습니다. 수집 데이터는 MQTT를 통해 서버로 전달하고, Python으로 수신 및 파싱하여 MySQL에 저장했습니다. 이후 SQL 기반으로 데이터를 정제하고 Node-RED 대시보드에서 강의실별 혼잡도 추이와 평면도 히트맵을 시각화했습니다.
